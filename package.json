@@ -1,0 +1,14 @@
+{
+  "name": "vulnerable-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js app with a known vulnerability for CI/CD demo.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.16.2",
+    "express-session": "1.15.5"   
+  },
+  "_comment": "This version has a known CVE (CVE-2018-17557)."
+}
